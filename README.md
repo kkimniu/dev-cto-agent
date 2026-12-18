@@ -17,21 +17,20 @@
 Read 도구만 쓰므로 파일을 수정하지 않습니다.
 
 ## 설치
-프로젝트 하나에만 설치:
+Claude Code 안에서 실행합니다.
 
-```bash
-mkdir -p .claude/agents
-curl -o .claude/agents/dev-cto.md https://raw.githubusercontent.com/kkimniu/dev-cto-agent/main/dev-cto.md
+```
+/plugin marketplace add kkimniu/dev-cto-agent
+/plugin install dev-cto-agent@dev-cto-agent
 ```
 
-모든 프로젝트에 설치:
+한 번에 설치하려면 (Claude Code 2.1.275 이상):
 
-```bash
-mkdir -p ~/.claude/agents
-curl -o ~/.claude/agents/dev-cto.md https://raw.githubusercontent.com/kkimniu/dev-cto-agent/main/dev-cto.md
+```
+/plugin install dev-cto-agent --marketplace kkimniu/dev-cto-agent
 ```
 
-설치 후 Claude Code를 다시 시작하세요.
+설치하면 에이전트 이름은 `dev-cto-agent:dev-cto`로 붙습니다.
 
 ## 사용 예시
 기획서 검토:

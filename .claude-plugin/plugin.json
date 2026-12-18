@@ -1,0 +1,10 @@
+{
+  "name": "dev-cto-agent",
+  "version": "1.0.0",
+  "description": "팀 프로젝트 기획서의 기술 실현성을 직설적으로 검토하는 CTO 에이전트",
+  "author": {
+    "name": "kkimniu"
+  },
+  "repository": "https://github.com/kkimniu/dev-cto-agent",
+  "keywords": ["agent", "cto", "review"]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "dev-cto-agent",
+  "description": "개발 CTO 에이전트 플러그인",
+  "owner": {
+    "name": "kkimniu"
+  },
+  "plugins": [
+    {
+      "name": "dev-cto-agent",
+      "source": "./",
+      "description": "기획서 기술 실현성 검토와 기술 방향 결정을 돕는 CTO 에이전트"
+    }
+  ]
+}
